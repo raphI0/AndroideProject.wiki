@@ -47,7 +47,7 @@ Gaëlle THIBAUDAT est notre gardienne de la forteresse 🏰. Issue de la filièr
 - Designer UX/UI
 - Architecte logiciel
 - Infographiste
-- Logiciel embarqué
+- Dévéloppeur Logiciel embarqué
 
 ---
 
