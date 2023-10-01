@@ -40,7 +40,7 @@ Matéo POURRIER est notre maestro des données 📊. Formé en science des donn�
 ### 🔒 THIBAUDAT Gaëlle 👩‍💼
 
 #### 📜 Biographie
-Gaëlle THIBAUDAT est notre gardienne de la forteresse 🏰. Avec une spécialisation en sécurité des systèmes et une riche expérience dans le développement mobile sécurisé, elle assure que notre application soit aussi solide qu'une muraille.
+Gaëlle THIBAUDAT est notre gardienne de la forteresse 🏰. Issue de la filière d'ingénieur en informatique et électronique des systèmes embarqués, elle apporte une solide formation technique à notre projet. Bien que ce soit sa première incursion dans le domaine de la conception d'applications mobiles, Gaëlle est une créatrice talentueuse et visuelle. Avec sa créativité artistique à toute épreuve, Gaëlle est déterminée à apprendre les secrets de la programmation mobile tout en ajoutant une touche de magie visuelle à notre projet. Nous sommes ravis d'avoir Gaëlle à bord, prête à défendre notre forteresse numérique avec sa créativité artistique.
 
 #### 🎯 Rôle dans le projet
 - Chef de projet
