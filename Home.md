@@ -44,7 +44,8 @@ Gaëlle THIBAUDAT est notre gardienne de la forteresse 🏰. Issue de la filièr
 
 #### 🎯 Rôle dans le projet
 - Chef de projet
-- Spécialiste en sécurité
+- Designer UX/UI
+- Architecte logiciel
 
 ---
 
