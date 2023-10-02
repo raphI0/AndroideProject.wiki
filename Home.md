@@ -29,11 +29,14 @@ Raphaël DUJARRIER-LESUEUR est un TGV 🚄 en matière de développement logicie
 ### 📊 POURRIER Matéo 👨‍🔬
 
 #### 📜 Biographie
-Matéo POURRIER est notre maestro des données 📊. Formé en science des données et en statistiques, il a un talent pour convertir des métriques brutes en informations exploitables. Matéo a travaillé dans diverses start-ups où il a développé des algorithmes d'apprentissage automatique pour améliorer l'engagement utilisateur. Grâce à sa capacité à analyser les tendances et à appliquer des modèles prédictifs, il est la clé de notre compréhension approfondie de nos utilisateurs.
+Matéo POURRIER est notre couteau suisse. Formé en microélectronique, informatique, et automatique, il a un talent pour comprendre certains aspects de l'interaction avec les systèmes. Matéo a travaillé dans diverses entreprises en tant développeur logiciel, notamment dans le cadre de l'utilisation de matériel réseau et de la cybersécurité. Mais également en développement d'interface utilisateur sur le thème de la vision artificielle et du traitement d'image. Expérimenté en développement objet et habitué l'étude de l'ergonomie des interfaces, Matéo mettra ses compétences au services du bien être de l'utilisateur. Son expertise diversifiée en fait un atout pour notre équipe de développement.
 
 #### 🎯 Rôle dans le projet
-- Analyste de données
-- Spécialiste de l'apprentissage automatique
+- Développeur POO
+- Concepteur UX/UI
+- Ergonome IHM
+- Optimisation des performances
+- Tests et amélioration continue
 
 ---
 
