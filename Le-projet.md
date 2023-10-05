@@ -1,9 +1,6 @@
-# Présentation du Projet LumosRise
+# Présentation du Projet ZenRise
 
 ## 1. Description du Concept Général de l'Application
-
-### Nom de l'Application
-**LumosRise**
 
 ### Public Cible
 L'application s'adresse à toute personne cherchant à améliorer la qualité de son réveil, de son sommeil et, par extension, sa qualité de vie.
