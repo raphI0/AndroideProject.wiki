@@ -28,6 +28,9 @@ Ces modules peuvent être activés individuellement ou ensemble pour offrir une 
 - **Besoins:** Réduire la somnolence matinale pour être plus productif
 - **Attentes:** Casse-têtes pour le stimuler mentalement dès le matin
 
+
+Dans le développement de notre application de réveil, nous avons identifié deux proto-personas clés : Sarah et Marc, qui incarnent des besoins et des attentes spécifiques en matière de qualité du sommeil et du réveil. Selon une étude récente, les adolescents qui sont réveillés par une alarme ou un membre de la famille ont tendance à avoir un sommeil plus court, même pendant les week-ends et les vacances (Gooley & Charoenthammanon, 2023). Ce constat est particulièrement pertinent pour Sarah, une étudiante en médecine qui a besoin d'un sommeil de qualité pour soutenir ses longues journées. Elle pourrait bénéficier d'un réveil en douceur avec lumière et sa playlist préférée sur Spotify. D'autre part, une autre étude a montré que la caféine peut décaler les phases de repos et d'activité du cycle veille-sommeil (Aframian et al., 2023). Ce constat est crucial pour Marc, un ingénieur logiciel qui cherche à réduire la somnolence matinale pour être plus productif. Les casse-têtes matinaux pourraient l'aider à stimuler mentalement son cerveau dès le matin, surtout s'il a des habitudes de consommation de caféine. Ces recherches scientifiques justifient l'existence de nos proto-personas et soulignent l'importance de personnaliser les fonctionnalités de notre application pour répondre aux besoins variés en matière de sommeil et de réveil.
+
 ---
 
 ## 3. Présentation des Applications, Jeux ou Services Similaires
