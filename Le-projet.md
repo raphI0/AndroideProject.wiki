@@ -52,3 +52,5 @@ Dans le développement de notre application de réveil, nous avons identifié de
 ## 4. Proposition de Valeur Ajoutée
 
 **ZenRise** s'inscrit comme une solution complète pour améliorer la qualité du réveil matinal. Contrairement à Alarmy, il propose un réveil lumineux. À la différence de Sleep Cycle, il offre des défis pour réveiller mentalement l'utilisateur. Et par rapport à Google Clock, il combine le réveil musical et le réveil lumineux en une seule plateforme. Cela permet à chaque utilisateur de configurer son réveil selon ses besoins spécifiques, répondant ainsi plus efficacement aux attentes des personas identifiés.
+
+## 5. Présentation du wireframe cliquable
