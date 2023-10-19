@@ -68,8 +68,6 @@ Dans le développement de notre application de réveil, nous avons identifié de
 
 ## 3. Présentation des Applications, Jeux ou Services Similaires
 
-## 3. Présentation des Applications, Jeux ou Services Similaires
-
 ### Alarmy (Sleep If U Can)
 #### Points Forts:
 - Propose de nombreuses méthodes pour éteindre l'alarme, y compris des jeux et des défis.
