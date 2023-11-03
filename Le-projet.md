@@ -123,7 +123,7 @@ Dans le développement de notre application de réveil, nous avons identifié de
 ## 6. Présentation des croquis
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/23ad25d0-9220-4044-9ede-499956fde3b3)
-\
+<br/>
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/696dedca-84ea-41db-af99-70121bb53487)
 \
