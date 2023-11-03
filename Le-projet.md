@@ -141,3 +141,11 @@ Dans le développement de notre application de réveil, nous avons identifié de
 
 Lien du Figma : https://www.figma.com/proto/98cVhV8tiKSzog5d9t9eM7/Wireframing-ZenRise?type=design&node-id=796209-126&t=7sxV9us3jWybwz0l-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=796209%3A24&show-proto-sidebar=1&mode=design
 
+Images de quelques wireframes : 
+
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/e6f1f754-f464-40cc-953c-c06b33c0d5f7)
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/c3f33961-51e9-46db-b342-4c0106c21e45)
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/f3d7390f-5d5d-4b09-8e68-3a037824c569)
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/cb4bc0f6-87d3-4922-980f-22c4ed48b682)
+
+
