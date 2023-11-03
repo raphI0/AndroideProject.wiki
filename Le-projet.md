@@ -112,9 +112,19 @@ Dans le développement de notre application de réveil, nous avons identifié de
 
 **ZenRise** s'inscrit comme une solution complète pour améliorer la qualité du réveil matinal. Contrairement à Alarmy, il propose un réveil lumineux. À la différence de Sleep Cycle, il offre des défis pour réveiller mentalement l'utilisateur. Et par rapport à Google Clock, il combine le réveil musical et le réveil lumineux en une seule plateforme. Cela permet à chaque utilisateur de configurer son réveil selon ses besoins spécifiques, répondant ainsi plus efficacement aux attentes des personas identifiés.
 
+---
+
 ## 5. Présentation du User Flow (avec Happy Path)
 
 <img width="4359" alt="UserFlow ZenRise" src="https://github.com/raphI0/AndroideProject/assets/108800883/c50b507e-fc32-4fa5-bdb4-f223c20a7289">
 
+---
+
 ## 6. Présentation des croquis
+
+---
+
 ## 7. Présentation du wireframe cliquable
+
+Lien du Figma : https://www.figma.com/proto/98cVhV8tiKSzog5d9t9eM7/Wireframing-ZenRise?type=design&node-id=796209-126&t=7sxV9us3jWybwz0l-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=796209%3A24&show-proto-sidebar=1&mode=design
+
