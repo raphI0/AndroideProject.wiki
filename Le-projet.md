@@ -144,7 +144,7 @@ Dans le développement de notre application de réveil, nous avons identifié de
 
 ## 7. Présentation du wireframe cliquable
 
-- **Lien du Figma** : https://www.figma.com/proto/98cVhV8tiKSzog5d9t9eM7/Wireframing-ZenRise?type=design&node-id=796209-126&t=7sxV9us3jWybwz0l-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=796209%3A24&show-proto-sidebar=1&mode=design
+- **Lien du Figma** : https://www.figma.com/proto/98cVhV8tiKSzog5d9t9eM7/Wireframing-ZenRise?type=design&node-id=796209-24&t=7sxV9us3jWybwz0l-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=796209%3A24&show-proto-sidebar=1
 
 - **Images de quelques wireframes** : 
 
