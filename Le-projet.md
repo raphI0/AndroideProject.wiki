@@ -37,6 +37,9 @@ Ces modules peuvent être activés individuellement ou ensemble pour offrir une 
 #### Citation
   > "Je veux me réveiller en me sentant fraîche et prête à affronter la journée, pas en sursaut à cause d'une alarme stridente."
 
+#### Résumé
+Sarah Croche représente la jeune étudiante moderne qui cherche à optimiser chaque aspect de sa vie quotidienne pour mieux réussir. Âgée de 25 ans et plongée dans le monde exigeant des études en médecine, elle valorise chaque minute de sommeil et aspire à des réveils qui la préparent mentalement et émotionnellement pour les défis du jour. Sa quête de bien-être la pousse à adopter des technologies qui facilitent un réveil progressif, accompagné de sa musique préférée qui l'accueille dans une nouvelle journée. Les matins, pour elle, devraient être une transition paisible entre le repos et l'activité, et non un saut abrupt et stressant dans la réalité. En utilisant son smartphone comme principal outil de gestion de sa routine matinale, Sarah recherche une application capable de l'accompagner avec une expérience personnalisée, qui non seulement respecte son besoin de douceur mais l'engage également avec des défis mentaux simples, assurant ainsi qu'elle se réveille pleinement alerte et prête à se plonger dans ses études et ses activités quotidiennes.
+
 ---
 
 ### Persona 2: Marc opolo
@@ -60,8 +63,10 @@ Ces modules peuvent être activés individuellement ou ensemble pour offrir une 
 #### Citation
   > "Je veux rapidement commencer ma journée et en étant déjà en mode 'résolution de problèmes'. Un bon réveil peut faire toute la différence."
 
+#### Résumé
+Marc Opolo incarne le professionnel technophile, conscient que la manière dont il commence sa journée peut influencer sa performance et sa productivité. À 40 ans, cet ingénieur logiciel sait que la somnolence matinale est son ennemi à vaincre pour tirer le meilleur de ses compétences analytiques et créatives. Il est en quête d'outils qui non seulement dissipent les brumes du sommeil mais qui stimulent également son esprit, le mettant ainsi sur la voie rapide de la résolution de problèmes. Pour Marc, les premiers instants après le réveil devraient être l'occasion de stimuler son cerveau avec des casse-têtes engageants, le préparant à aborder sa journée de travail avec acuité. En dépit de sa tendance à appuyer sur le bouton "snooze", il aspire à un réveil qui l'invite naturellement à émerger du sommeil. Amateur de technologie et utilisateur assidu d'applications de productivité, il est toujours à la recherche de cette solution qui pourrait transformer ses matins et, par extension, ses journées de travail.
 
-
+-----
 Dans le développement de notre application de réveil, nous avons identifié deux proto-personas clés : Sarah et Marc, qui incarnent des besoins et des attentes spécifiques en matière de qualité du sommeil et du réveil. Selon une étude récente, les adolescents qui sont réveillés par une alarme ou un membre de la famille ont tendance à avoir un sommeil plus court, même pendant les week-ends et les vacances (Gooley & Charoenthammanon, 2023). Ce constat est particulièrement pertinent pour Sarah, une étudiante en médecine qui a besoin d'un sommeil de qualité pour soutenir ses longues journées. Elle pourrait bénéficier d'un réveil en douceur avec lumière et sa playlist préférée sur Spotify. D'autre part, une autre étude a montré que la caféine peut décaler les phases de repos et d'activité du cycle veille-sommeil (Aframian et al., 2023). Ce constat est crucial pour Marc, un ingénieur logiciel qui cherche à réduire la somnolence matinale pour être plus productif. Les casse-têtes matinaux pourraient l'aider à stimuler mentalement son cerveau dès le matin, surtout s'il a des habitudes de consommation de caféine. Ces recherches scientifiques justifient l'existence de nos proto-personas et soulignent l'importance de personnaliser les fonctionnalités de notre application pour répondre aux besoins variés de chaque individus en matière de sommeil et de réveil.
 
 ---
@@ -98,7 +103,7 @@ Dans le développement de notre application de réveil, nous avons identifié de
 #### Points Forts:
 - Intégration avec Spotify pour des réveils musicaux.
 - Interface utilisateur simple et épurée.
-- Synchronisation avec d'autres services Google, comme Google Assistant.
+- Synchronisation avec d'autres services.
 - Gratuit et sans publicités.
 
 #### Points Faibles:
