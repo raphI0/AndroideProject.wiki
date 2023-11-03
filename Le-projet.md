@@ -123,24 +123,19 @@ Dans le développement de notre application de réveil, nous avons identifié de
 ## 6. Présentation des croquis
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/23ad25d0-9220-4044-9ede-499956fde3b3)
-
-
+\
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/696dedca-84ea-41db-af99-70121bb53487)
-
-
+\
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/f4287e9f-0bf4-4bb9-b122-77e077c9e24e)
-
-
+\
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/aa031f44-70fa-4274-ac9e-9e907cb13442)
-
-
+\
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/57686c3c-f36b-45bc-b772-ecb856da1b71)
-
-
+\
 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/71518f35-16a5-44e7-abf9-664bd3d167c0)
 
