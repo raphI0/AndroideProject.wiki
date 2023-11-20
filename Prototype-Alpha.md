@@ -71,13 +71,25 @@ Pour le moment nous nous sommes inspirés de l'existant pour les paramètres en 
 
 ## Fonctionnalités
 
-### Reveil
+Au niveau des fonctionnalités nous avons décidé d'effectuer quelques fonctionnalités de bases pour tester la barre de navigation. Pour cela nous nous sommes inspirés d'autres codes de réveils pour faire un chronomètre et un minuteur.
+
+Ces fonctionnalités ont été faites pour découvrir et dans le but de pouvoir occuper la barre de navigation facilement en s'inspirant de fonctionnalités très connues du genre d'application sur lequel on travaille.
+
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/b4f5bc72-4c82-411e-bbef-88689f6bb192)
+
+
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/b4f5bc72-4c82-411e-bbef-88689f6bb192)
+
+Elles ne sont pas vouées a toute rester dans le projet mais plutot a liberer leur place pour des fonctionnalités évoqués dans notre conception initiale de l'application : la production de lumière associée au réveil et enfin la mise en place d'énigmes de réveil.
+
+
+
 
 ---
 
 ## Code
 
-Lien du dépot github du projet : 
+Lien du dépot github du projet : https://github.com/raphI0/AndroideProject/wiki/Prototype-Alpha/_edit
 Le code à considérer comme notre prototype alpha est la branche ProjectRefactor du dépot git.
 
 ---
