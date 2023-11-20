@@ -21,7 +21,7 @@ Conception et ajout d'un bouton défilant dans l'interface pour la liste d'alarm
 
 Problème de Code Initial :
 
-Découverte d'un problème avec le code initial de [Insérer le nom de l'auteur].
+Découverte d'un problème avec le code initial de Gaëlle.
 Le code qui était fonctionnel au début ne fonctionne plus après des modifications non spécifiées.
 
 Raphael - Interface Utilisateur :
