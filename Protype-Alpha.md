@@ -1,14 +1,17 @@
-## Évolution du concept de l’application
+# Prototype Alpha
 
-![image](https://github.com/raphI0/AndroideProject/assets/125808717/ba711215-5ad6-42c9-af17-6518b9382e0b)
+## Evolution du  Concept de l'Application
+
+Différences majeures avec le concept initial
 
 
-
-
-
+---
 
 ## Fonctionnalités
-- Alarme
-- Vibreur
-- App bar (Menu paramètres)
+
+### Reveil
+
 ## Code
+
+Lien du dépot github du projet : 
+Le code à considérer comme notre prototype alpha est la branche ... du dépot git.
