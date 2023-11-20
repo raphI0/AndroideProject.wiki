@@ -1,5 +1,7 @@
-Évolution du concept de l’application
+## Évolution du concept de l’application
 
-Fonctionnalités
-
-Code
+## Fonctionnalités
+- Alarme
+- Vibreur
+- App bar (Menu paramètres)
+## Code
