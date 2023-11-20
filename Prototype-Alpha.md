@@ -78,9 +78,9 @@ Ces fonctionnalités ont été faites pour découvrir et dans le but de pouvoir 
 ![image](https://github.com/raphI0/AndroideProject/assets/108800883/b4f5bc72-4c82-411e-bbef-88689f6bb192)
 
 
-![image](https://github.com/raphI0/AndroideProject/assets/108800883/b4f5bc72-4c82-411e-bbef-88689f6bb192)
+![image](https://github.com/raphI0/AndroideProject/assets/108800883/08b2d15c-4465-4097-85ba-4114cb1b9c4d)
 
-Elles ne sont pas vouées a toute rester dans le projet mais plutot a liberer leur place pour des fonctionnalités évoqués dans notre conception initiale de l'application : la production de lumière associée au réveil et enfin la mise en place d'énigmes de réveil.
+Elles ne sont pas vouées a toute rester dans le projet mais plutôt a libérer leur place pour des fonctionnalités évoqués dans notre conception initiale de l'application : la production de lumière associée au réveil et enfin la mise en place d'énigmes de réveil.
 
 
 
@@ -89,7 +89,8 @@ Elles ne sont pas vouées a toute rester dans le projet mais plutot a liberer le
 
 ## Code
 
-Lien du dépot github du projet : https://github.com/raphI0/AndroideProject/wiki/Prototype-Alpha/_edit
+Lien du dépot github du projet : https://github.com/raphI0/AndroideProject/wiki/Prototype-Alpha/_edit.
+
 Le code à considérer comme notre prototype alpha est la branche ProjectRefactor du dépot git.
 
 ---
