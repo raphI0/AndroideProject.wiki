@@ -11,7 +11,11 @@ Différences majeures avec le concept initial
 
 ### Reveil
 
+---
+
 ## Code
 
 Lien du dépot github du projet : 
 Le code à considérer comme notre prototype alpha est la branche ... du dépot git.
+
+---
