@@ -3,22 +3,26 @@
 ## Évolution du Concept d’Application
 
 ### Changements Majeurs
+
 1. **Abandon des prototypes initiaux :** 
-   - Utilisation initiale de l'Alarm Manager et d'une ébauche d'interface.
-   - Abandon pour cause de contraintes de temps et connaissances techniques limitées.
+   - **Contexte :** Nous avions développé deux prototypes distincts au début du projet. Le premier prototype se focalisait sur l'utilisation de l'Alarm Manager pour le fonctionnement d'un réveil, tandis que le second était une ébauche d'interface pour notre réveil.
+   - **Défi :** Face à un manque de temps et à des lacunes en termes de connaissances techniques, ces prototypes, bien qu'innovants, n'étaient pas suffisamment aboutis pour être intégrés dans notre solution finale.
+   - **Décision :** Nous avons pris la décision stratégique d'abandonner ces prototypes pour nous orienter vers une solution plus robuste et fiable.
 
 2. **Adoption d'un réveil open-source :**
-   - Choix d'une solution en Kotlin après analyse des options disponibles.
-   - Concentration sur les fonctionnalités annexes.
+   - **Recherche et sélection :** Après un processus intensif de benchmarking et d'évaluation des différentes solutions open-source disponibles en Kotlin, nous avons sélectionné le réveil open-source le plus abouti et fiable.
+   - **Avantages :** Cette décision nous a permis de concentrer nos efforts sur le développement de fonctionnalités annexes, essentielles à la valeur ajoutée de notre application.
 
 3. **Modification de l'UI/UX :**
-   - Repensée pour s'adapter au nouveau réveil open-source.
-   - Développement d'une version alternative, non encore fusionnée.
+   - **Travail sur l'interface :** L'interface utilisateur a été entièrement repensée pour s'adapter au réveil open-source sélectionné. Un travail considérable a été effectué pour garantir une expérience utilisateur fluide et intuitive.
+   - **Version alternative :** Une version alternative de l'UI/UX a été développée, offrant une meilleure intégration avec les énigmes, bien qu'elle ne soit pas encore fusionnée avec la version principale de l'application.
 
 ### Justifications
-- **Personas :** Répondre aux besoins des utilisateurs cibles.
-- **Utilisabilité :** Amélioration de la facilité d'utilisation et accessibilité.
-- **Faisabilité :** Réalisable avec nos ressources et compétences.
+
+- **Adaptation aux Personas :** Les modifications apportées ont été guidées par une compréhension approfondie de nos personas. En se concentrant sur leurs besoins et préférences, nous avons pu créer une application plus alignée sur les attentes des utilisateurs finaux.
+- **Amélioration de l'Utilisabilité :** Chaque changement a été évalué en termes d'impact sur l'utilisabilité de l'application. Notre objectif était de rendre l'application non seulement fonctionnelle mais également plaisante et intuitive à utiliser.
+- **Prise en compte de la Faisabilité :** Nous avons dû évaluer la faisabilité technique de chaque modification envisagée. Cette approche nous a permis de nous concentrer sur des améliorations réalisables, garantissant ainsi la livraison d'une application stable et performante.
+
 
 ## Fonctionnalité
 
