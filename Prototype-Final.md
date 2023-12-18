@@ -4,24 +4,24 @@
 
 ### Changements Majeurs
 
-1. **Abandon des prototypes initiaux :** 
-   - **Contexte :** Nous avions développé deux prototypes distincts au début du projet. Le premier prototype se focalisait sur l'utilisation de l'Alarm Manager pour le fonctionnement d'un réveil, tandis que le second était une ébauche d'interface pour notre réveil.
+1. **Elaboration des prototypes initiaux :** 
+   - **Contexte :** Nous avions développé deux prototypes distincts au début du projet. Le premier prototype se focalisait sur l'utilisation de l'Alarm Manager pour le fonctionnement d'un réveil, tandis que le second était une ébauche d'interface pour notre réveil usant de jetpack compose.
    - **Défi :** Face à un manque de temps et à des lacunes en termes de connaissances techniques, ces prototypes, bien qu'innovants, n'étaient pas suffisamment aboutis pour être intégrés dans notre solution finale.
    - **Décision :** Nous avons pris la décision stratégique d'abandonner ces prototypes pour nous orienter vers une solution plus robuste et fiable.
 
-2. **Adoption d'un réveil open-source :**
+2. **Adoption d'une base open-source :**
    - **Recherche et sélection :** Après un processus intensif de benchmarking et d'évaluation des différentes solutions open-source disponibles en Kotlin, nous avons sélectionné le réveil open-source le plus abouti et fiable.
    - **Avantages :** Cette décision nous a permis de concentrer nos efforts sur le développement de fonctionnalités annexes, essentielles à la valeur ajoutée de notre application.
 
 3. **Modification de l'UI/UX :**
    - **Travail sur l'interface :** L'interface utilisateur a été entièrement repensée pour s'adapter au réveil open-source sélectionné. Un travail considérable a été effectué pour garantir une expérience utilisateur fluide et intuitive.
-   - **Version alternative :** Une version alternative de l'UI/UX a été développée, offrant une meilleure intégration avec les énigmes, bien qu'elle ne soit pas encore fusionnée avec la version principale de l'application.
+   - **Version alternative :** Une seconde version a été développée en parallèle, offrant une meilleure intégration avec les énigmes, bien qu'elle ne soit pas encore fusionnée avec la nouvelle version UI/UX de l'application.
 
 ### Justifications
 
-- **Adaptation aux Personas :** Les modifications apportées ont été guidées par une compréhension approfondie de nos personas. En se concentrant sur leurs besoins et préférences, nous avons pu créer une application plus alignée sur les attentes des utilisateurs finaux.
-- **Amélioration de l'Utilisabilité :** Chaque changement a été évalué en termes d'impact sur l'utilisabilité de l'application. Notre objectif était de rendre l'application non seulement fonctionnelle mais également plaisante et intuitive à utiliser.
-- **Prise en compte de la Faisabilité :** Nous avons dû évaluer la faisabilité technique de chaque modification envisagée. Cette approche nous a permis de nous concentrer sur des améliorations réalisables, garantissant ainsi la livraison d'une application stable et performante.
+- **Adaptation aux Personas :** Les modifications apportées ont été guidées par une compréhension approfondie de nos personas. En se concentrant sur leurs besoins et préférences, nous avons pu créer une application plus alignée sur les attentes de nos utilisateurs finaux.
+- **Amélioration de l'Utilisabilité :** Chaque changement a été évalué en termes d'impact sur l'utilisabilité de l'application. Notre objectif était de rendre l'application non seulement fonctionnelle mais également plaisante et intuitive à utiliser, dans le but de garder nos utilisateurs actifs.
+- **Prise en compte de la Faisabilité :** Nous avons dû évaluer la faisabilité technique de chaque modification envisagée. Cette approche nous a permis de nous concentrer sur des améliorations réalisables, garantissant ainsi l'avancée du projet.
 
 
 ## Fonctionnalité
@@ -38,12 +38,13 @@
 ## Code
 
 - **Dépôt Git :** Contient le code source, les scripts d'intégration, et la documentation.
-- **Fonctionnalités :** Code du vibreur, des énigmes, et autres éléments essentiels.
+- **Fonctionnalités :** Code du vibreur, des énigmes, et autres éléments essentiels notamment pour l'UI/UX.
 
 ## Test d’Utilisabilité
 
 ### Méthodologie
-- Tests en classe et feedback des utilisateurs.
+- Tests en classe et feedback des utilisateurs : 
+https://uqacca0-my.sharepoint.com/:x:/g/personal/rdlesueur_etu_uqac_ca/ESZhjq5sfyZPtG-fTRzmQpEB_7ARqY3SFbm2JnrcWBgNFw?e=yFjxpB
 
 ### Résultats et Analyse
 - Identification et résolution de problèmes critiques.
