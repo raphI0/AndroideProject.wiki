@@ -82,8 +82,8 @@ Les résultats montrent que les utilisateurs prévoient d'utiliser fréquemment 
 ZenRise se distingue des applications concurrentes par son approche complète et personnalisée du réveil. Elle combine des fonctionnalités de réveil lumineux, musical et de défis matinaux, répondant aux besoins spécifiques identifiés lors des tests d'utilisabilité et des études sur nos personas.
 
 ### Résultats et Analyse
-- Identification et résolution de problèmes critiques.
-- Améliorations basées sur les retours utilisateurs.
+- Identification et résolution de problèmes mineurs, aucun problème critique révélé lors des phases de tests.
+- Améliorations mineurs basées sur les retours utilisateurs.
 
 ## Appréciation Globale
 
