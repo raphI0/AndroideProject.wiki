@@ -19,7 +19,7 @@
 
 ### Justifications
 
-- **Adaptation aux Personas :** Les modifications apportées ont été guidées par une compréhension approfondie de nos personas. En se concentrant sur leurs besoins et préférences, nous avons pu créer une application plus alignée sur les attentes de nos utilisateurs finaux.
+- **Adaptation aux Personas :** Les modifications apportées ont été guidées par une compréhension approfondie de nos persona. En se concentrant sur leurs besoins et préférences, nous avons pu créer une application plus alignée sur les attentes de nos utilisateurs finaux.
 - **Amélioration de l'Utilisabilité :** Chaque changement a été évalué en termes d'impact sur l'utilisabilité de l'application. Notre objectif était de rendre l'application non seulement fonctionnelle mais également plaisante et intuitive à utiliser, dans le but de garder nos utilisateurs actifs.
 - **Prise en compte de la Faisabilité :** Nous avons dû évaluer la faisabilité technique de chaque modification envisagée. Cette approche nous a permis de nous concentrer sur des améliorations réalisables, garantissant ainsi l'avancée du projet.
 
@@ -52,4 +52,4 @@ https://uqacca0-my.sharepoint.com/:x:/g/personal/rdlesueur_etu_uqac_ca/ESZhjq5sf
 
 ## Appréciation Globale
 
-Malgré les défis, notamment l'abandon de l'intégration de Spotify, l'équipe a produit une application fonctionnelle et conviviale. Les modifications et améliorations, basées sur des choix stratégiques et des tests d'utilisabilité, ont significativement amélioré l'expérience utilisateur.
+Ce parcours, bien que semé d'obstacles et de réorientations, a été une expérience enrichissante pour l'équipe. Chaque étape a contribué à notre compréhension globale du projet et à notre capacité à s'adapter aux défis rencontrés. Notre engagement envers le projet est resté inébranlable, et les résultats obtenus témoignent de notre dévouement et de notre esprit d'innovation.
