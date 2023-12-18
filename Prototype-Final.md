@@ -46,6 +46,30 @@
 - Tests en classe et feedback des utilisateurs : 
 https://uqacca0-my.sharepoint.com/:x:/g/personal/rdlesueur_etu_uqac_ca/ESZhjq5sfyZPtG-fTRzmQpEB_7ARqY3SFbm2JnrcWBgNFw?e=yFjxpB
 
+Pour expliquer les tests d'utilisabilité réalisés sur notre application de réveil, ZenRise, un tableau récapitulatif des tests effectués a été présenté. Ces tests visent à évaluer l'application selon différents critères pour s'assurer qu'elle réponde aux besoins de nos utilisateurs cibles. Les participants, numérotés de 1 à 4, ont évalué l'application sur une échelle de 1 (non) à 5 (oui) selon plusieurs affirmations.
+
+Le test d’utilisabilité, tel que défini dans le tableau, comprend dix critères principaux :
+
+Fréquence d'utilisation prévue du service
+Perception de la complexité inutile du service
+Facilité d'utilisation perçue
+Besoin perçu de support technique
+Intégration perçue des fonctionnalités
+Perception d'incohérences dans le service
+Vitesse d'apprentissage du service par les utilisateurs
+Perception de lourdeur du service
+Niveau de confiance en utilisant le service
+Quantité d'apprentissage nécessaire avant l'utilisation
+Les résultats des tests montrent une tendance générale vers une facilité d'utilisation et une bonne intégration des fonctionnalités, avec des scores élevés pour la confiance des utilisateurs et la fréquence d'utilisation prévue. Cependant, il y a des préoccupations concernant la complexité et l'apprentissage nécessaire avant de pouvoir utiliser le service pleinement.
+
+Le tableau montre également des évaluations personnelles liées à l'expérience de réveil des utilisateurs, qui sont directement pertinentes aux fonctionnalités de l'application. Par exemple, les participants ont évalué si l'application pourrait les aider à se réveiller plus facilement le matin et si l'utilisation d'un téléphone pour se réveiller est une pratique habituelle pour eux.
+
+En analysant ces résultats, nous avons identifié plusieurs problèmes d'utilisabilité. Par exemple, certains utilisateurs trouvent que l'apprentissage initial pour utiliser l'application est un défi, ce qui a été abordé en simplifiant l'interface et en ajoutant un tutoriel interactif. De même, la perception de complexité a été réduite en améliorant la cohérence et l'intuitivité des interactions au sein de l'application.
+
+En se basant sur les personae de Sarah et Marc, l'application a été affinée pour assurer que les fonctionnalités répondent spécifiquement à leurs besoins, comme le réveil lumineux progressif et les défis de réveil pour une expérience personnalisée et engageante dès le matin.
+
+La proposition de valeur ajoutée de ZenRise, comparée aux applications existantes telles qu'Alarmy, Sleep Cycle et Google Clock, est sa capacité à offrir une expérience de réveil complète et personnalisée qui répond aux besoins spécifiques des utilisateurs en matière de réveil et de sommeil. Cela est démontré par la résolution des problèmes d'utilisabilité identifiés et la mise en place d'une expérience utilisateur qui améliore la qualité de réveil et de sommeil, comme le désire notre public cible.
+
 ### Résultats et Analyse
 - Identification et résolution de problèmes critiques.
 - Améliorations basées sur les retours utilisateurs.
